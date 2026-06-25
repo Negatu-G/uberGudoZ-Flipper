@@ -1,0 +1,13 @@
+App(
+    appid="snake_3d",
+    name="3D Snake",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="snake_3d_app",
+    stack_size=2048,
+    fap_category="Games",
+    fap_version=(1, 0),
+    fap_description="3D Snake game with isometric view",
+    fap_author="uberGudoZ",
+    fap_weburl="https://github.com/negatu-g/ubergudoz-flipper",
+    fap_icon_assets="images",
+)
